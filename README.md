@@ -1,5 +1,5 @@
 # 🧠 Left vs Right-Handed Lifespan Analysis  
-### Investigating if handedness truly impacts how long we live  
+### Investigating if handedness truly impacts how long we live.  
 
 ---
 
